@@ -1,0 +1,16 @@
+{
+  "name": "Mr. CHACHAR — Author",
+  "short_name": "Mr. CHACHAR",
+  "description": "Funny, honest activity books and keepsake journals for expecting moms, new parents, and the people in their corner.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F6EEE0",
+  "theme_color": "#0F333F",
+  "icons": [
+    {
+      "src": "assets/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
