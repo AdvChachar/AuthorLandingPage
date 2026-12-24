@@ -23,20 +23,14 @@ You can get the ASIN from your KDP Bookshelf (the book's detail page) or from th
 
 ---
 
-## Live deployment (GitHub Pages) — status 2026-12-20
+## Live deployment (GitHub Pages) — live status 2026-12-24 23:12 PKT
 
-**Repo:** `advchachar/AuthorLandingPage` (Pages enabled, branch `main`, root).
-**Working subpath URL:** `https://advchachar.github.io/AuthorLandingPage/`
-**Pinterest profile website field:** `advchachar.github.io` — currently **404** because the repo is not named `advchachar.github.io` and the site is served from the subpath.
+**Repo:** `AdvChachar/advchachar.github.io` (renamed from `AdvChachar/AuthorLandingPage`; Pages enabled, branch `main`, root).
+**Live URL:** `https://advchachar.github.io/` — root + all 19 asset URLs returned 200 after the 2026-12-24 upload (commit `01c4988`; 24 files at repo root, matching this folder).
 
-**Two things missing on the live site (fix before sending traffic):**
+**Book 2 cover update (2026-12-24 late evening, LIVE):** `assets/covers/book2.jpg` was replaced with the new floral journal cover (900 × 1165 px, 140,591 bytes, SHA-256 `B3030C1BF3C3DE3C07D8D6E1292BAA17CA19B9B551966F8CFF4F87BAC1C46629`). Published to `AdvChachar/advchachar.github.io` in commit `ab09eee` (2026-12-24 23:11 PKT) and confirmed live at `https://advchachar.github.io/assets/covers/book2.jpg` (140,591 bytes, floral — the old dark cover was 87,390 bytes). The Book 2 card still shows “Coming soon” + “Get launch news” on the live site until the KDP paperback goes live.
 
-1. The `assets/` folder is not in the GitHub repo. The live page has no cover image, no fonts, no favicon, and the free-sample PDF is a 404. Upload the whole `assets` folder from this directory to the repo root (GitHub → repo → **Add file → Upload files** → drag the `assets` folder → Commit).
-2. Either **rename the repo** `AuthorLandingPage` → `advchachar.github.io` (Settings → General → Repository name) so the existing Pinterest link `https://advchachar.github.io/` works, **or** change the Pinterest website field to `https://advchachar.github.io/AuthorLandingPage/`. The local OG/Twitter/JSON-LD URLs now point to `https://advchachar.github.io/` (root), which matches the rename option.
-
-After uploading, open the live URL on mobile and check: cover loads, fonts load, **Download the free sample (PDF)** works, **Buy the paperback** opens `B0HWY3V469`, **Kindle edition** opens `B0HWYQYGDN`.
-
-**Email:** the email button now uses the real inbox `chachar1819@gmail.com` (set 2026-12-23; replaced the `hello@mrchachar.com` placeholder).
+**Email:** the email button uses the real inbox `chachar1819@gmail.com` (set 2026-12-23; replaced the `hello@mrchachar.com` placeholder).
 
 ---
 
@@ -45,7 +39,7 @@ After uploading, open the live URL on mobile and check: cover loads, fonts load,
 | Place | What to change |
 |---|---|
 | Book 1 links | **Live:** paperback `https://www.amazon.com/dp/B0HWY3V469` (ISBN 9798153170091) and Kindle `https://www.amazon.com/dp/B0HWYQYGDN` — update only if Amazon changes the ASINs |
-| Book 2 status | **Not live yet (confirmed 2026-12-20):** shows "Coming soon" with a "Get launch news" link — add a real buy button when it launches |
+| Book 2 status | **Not live yet** — paperback **In review** on KDP since 2026-12-24 (low-content review 3–4 weeks; no ASIN yet). Card shows "Coming soon" + "Get launch news"; `assets/covers/book2.jpg` is now the floral cover (live on GitHub Pages since 2026-12-24, commit `ab09eee`). Add a real buy button when it launches. |
 | Footer "All books" | `https://www.amazon.com/s?k=Mr+CHACHAR&i=stripbooks` → your Amazon author page or storefront |
 | Email | `chachar1819@gmail.com` (live in `index.html` since 2026-12-23; replaced placeholder `hello@mrchachar.com`) |
 | Pinterest | **Live:** `https://www.pinterest.com/mrchacharbooks/` (confirmed 2026-12-20) |
@@ -90,13 +84,11 @@ Free, HTTPS included. Add a custom domain later under **Domain management**.
 2. Upload the folder or zip.
 3. Project name: `mrchachar`. Deploy.
 
-**GitHub Pages (current host)**
-1. Repo: `advchachar/AuthorLandingPage` → rename it to `advchachar.github.io` (Settings → General → Repository name) so the site serves at the root.
-2. Upload **all** files and the `assets` folder to the repo root (not the folder itself). The `assets` folder is currently missing from the repo.
+**GitHub Pages (current host — live)**
+1. Repo: `AdvChachar/advchachar.github.io` (renamed from `AuthorLandingPage`) — the site serves from the root: `https://advchachar.github.io/`.
+2. Upload **all** files and the `assets` folder to the repo root (uploaded 2026-12-24; `assets/covers/book2.jpg` floral cover committed `ab09eee`).
 3. Settings → Pages → Deploy from a branch → `main` / root.
 4. URL: `https://advchachar.github.io/`.
-
-If you keep the repo named `AuthorLandingPage`, the URL is `https://advchachar.github.io/AuthorLandingPage/`; change `"start_url": "/"` in `site.webmanifest` to `"start_url": "./"` and update the OG/Twitter URLs in `index.html` to the subpath.
 
 ---
 
