@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Mr. CHACHAR monogram">
+  <rect width="64" height="64" rx="16" fill="#0F333F"/>
+  <text x="32" y="43" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="700" fill="#F6EEE0">MC</text>
+  <circle cx="51" cy="13" r="6" fill="#F7BA2B"/>
+</svg>
