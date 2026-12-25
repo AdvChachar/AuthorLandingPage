@@ -785,6 +785,10 @@ p:last-child {
   margin-top: auto;
 }
 
+.book-card .price {
+  margin-top: 10px;
+}
+
 .book-card--soon {
   background: #fbf3e4;
 }

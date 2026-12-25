@@ -23,12 +23,14 @@ You can get the ASIN from your KDP Bookshelf (the book's detail page) or from th
 
 ---
 
-## Live deployment (GitHub Pages) — live status 2026-12-24 23:12 PKT
+## Live deployment (GitHub Pages) — live status 2026-12-25 (Book 2 live)
 
 **Repo:** `AdvChachar/advchachar.github.io` (renamed from `AdvChachar/AuthorLandingPage`; Pages enabled, branch `main`, root).
 **Live URL:** `https://advchachar.github.io/` — root + all 19 asset URLs returned 200 after the 2026-12-24 upload (commit `01c4988`; 24 files at repo root, matching this folder).
 
-**Book 2 cover update (2026-12-24 late evening, LIVE):** `assets/covers/book2.jpg` was replaced with the new floral journal cover (900 × 1165 px, 140,591 bytes, SHA-256 `B3030C1BF3C3DE3C07D8D6E1292BAA17CA19B9B551966F8CFF4F87BAC1C46629`). Published to `AdvChachar/advchachar.github.io` in commit `ab09eee` (2026-12-24 23:11 PKT) and confirmed live at `https://advchachar.github.io/assets/covers/book2.jpg` (140,591 bytes, floral — the old dark cover was 87,390 bytes). The Book 2 card still shows “Coming soon” + “Get launch news” on the live site until the KDP paperback goes live.
+**Book 2 cover update (2026-12-24 late evening, LIVE):** `assets/covers/book2.jpg` was replaced with the new floral journal cover (900 × 1165 px, 140,591 bytes, SHA-256 `B3030C1BF3C3DE3C07D8D6E1292BAA17CA19B9B551966F8CFF4F87BAC1C46629`). Published to `AdvChachar/advchachar.github.io` in commit `ab09eee` (2026-12-24 23:11 PKT) and confirmed live at `https://advchachar.github.io/assets/covers/book2.jpg` (140,591 bytes, floral — the old dark cover was 87,390 bytes).
+
+**Book 2 launch — LIVE (2026-12-25, verified on Amazon ~18:16 PKT):** paperback **ASIN `B0HXRCSRCL`**, $16.99, 108 pages — https://www.amazon.com/dp/B0HXRCSRCL. The Book 2 card now shows **Buy on Amazon** (primary button) with the $16.99 paperback price line; the “Coming soon” badge and `book-card--soon` class were removed. Book 3 remains “Coming soon”. The update was published to `AdvChachar/advchachar.github.io` on `main` and verified live.
 
 **Email:** the email button uses the real inbox `chachar1819@gmail.com` (set 2026-12-23; replaced the `hello@mrchachar.com` placeholder).
 
@@ -39,7 +41,7 @@ You can get the ASIN from your KDP Bookshelf (the book's detail page) or from th
 | Place | What to change |
 |---|---|
 | Book 1 links | **Live:** paperback `https://www.amazon.com/dp/B0HWY3V469` (ISBN 9798153170091) and Kindle `https://www.amazon.com/dp/B0HWYQYGDN` — update only if Amazon changes the ASINs |
-| Book 2 status | **Not live yet** — paperback **In review** on KDP since 2026-12-24 (low-content review 3–4 weeks; no ASIN yet). Card shows "Coming soon" + "Get launch news"; `assets/covers/book2.jpg` is now the floral cover (live on GitHub Pages since 2026-12-24, commit `ab09eee`). Add a real buy button when it launches. |
+| Book 2 status | **Live:** paperback `https://www.amazon.com/dp/B0HXRCSRCL` (ASIN `B0HXRCSRCL`, $16.99, 108 pp; verified 2026-12-25 ~18:16 PKT). Card shows the floral cover, $16.99 paperback price line, and **Buy on Amazon** button; “Coming soon” badge removed. Floral cover live since 2026-12-24 (commit `ab09eee`). |
 | Footer "All books" | `https://www.amazon.com/s?k=Mr+CHACHAR&i=stripbooks` → your Amazon author page or storefront |
 | Email | `chachar1819@gmail.com` (live in `index.html` since 2026-12-23; replaced placeholder `hello@mrchachar.com`) |
 | Pinterest | **Live:** `https://www.pinterest.com/mrchacharbooks/` (confirmed 2026-12-20) |
@@ -146,7 +148,8 @@ Author_Website/
 ## QA checklist before you share the link
 
 - [ ] Book 1 buttons open the live paperback (`B0HWY3V469`) and Kindle (`B0HWYQYGDN`) pages.
-- [ ] Books 2 and 3 say "Coming soon" only while they are actually coming soon.
+- [ ] Book 2 button opens the live paperback (`B0HXRCSRCL`) and the price line matches Amazon ($16.99).
+- [ ] Book 3 says "Coming soon" only while it is actually coming soon.
 - [ ] Email button opens your real inbox.
 - [ ] The sample PDF downloads and opens.
 - [ ] Mobile menu opens, closes, and closes after tapping a link.
